@@ -9,3 +9,5 @@ Pillow>=11,<13          # open, check, rotate, resize and re-save uploaded image
 torch>=2.6,<3           # runs the AI model on the CPU
 transformers>=5.0,<6    # downloads and runs the pretrained CLIP model
 pytest>=8,<10           # automated tests
+fastapi
+uvicorn
